@@ -1,23 +1,23 @@
 body {
-    background-color: #8BBB92;
+    background-color: #B0E4CC;
 }
 
 nav {
-    color: #092328;
-    background-color: #2A835F;
+    color: #B0E4CC;
+    background-color: #408A71;
     width: 20%;
     height: auto;
-    border: 5px solid #12544F;
+    border: 5px solid #091413;
     padding: 5px;
     text-align: center;
 }
 
 main {
-    color: #361626;
-    background-color: #ff98cb;
+    color: #B0E4CC;
+    background-color: #408A71;
     width: auto;
     height: auto;
-    border: 10px solid #e960a5;
+    border: 10px solid #091413;
     padding: 15px;
     text-align: center;
 }
